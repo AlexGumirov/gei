@@ -1,0 +1,12 @@
+{
+    "errors": [
+        {
+            "Message": "cannot return a value from void method",
+            "Position": {
+                "column": 9,
+                "line": 8
+            }
+        }
+    ],
+    "success": false
+}

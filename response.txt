@@ -1,0 +1,402 @@
+{
+    "ast": {
+        "node_type": "Program",
+        "position": {
+            "column": 1,
+            "line": 1
+        },
+        "name": null,
+        "value": null,
+        "literal_type": null,
+        "operator": null,
+        "modifiers": [],
+        "is_array": null,
+        "return_type": null,
+        "field_type": null,
+        "param_type": null,
+        "parameters": [],
+        "arguments": [],
+        "statements": [],
+        "children": [],
+        "classes": [
+            {
+                "node_type": "ClassDeclaration",
+                "position": {
+                    "column": 1,
+                    "line": 1
+                },
+                "name": "Main",
+                "value": null,
+                "literal_type": null,
+                "operator": null,
+                "modifiers": [],
+                "is_array": null,
+                "return_type": null,
+                "field_type": null,
+                "param_type": null,
+                "parameters": [],
+                "arguments": [],
+                "statements": [],
+                "children": [],
+                "classes": [],
+                "imports": [],
+                "fields": [],
+                "methods": [
+                    {
+                        "node_type": "MethodDeclaration",
+                        "position": {
+                            "column": 28,
+                            "line": 2
+                        },
+                        "name": "main",
+                        "value": null,
+                        "literal_type": null,
+                        "operator": null,
+                        "modifiers": [
+                            "public",
+                            "static"
+                        ],
+                        "is_array": null,
+                        "return_type": {
+                            "node_type": "Type",
+                            "position": {
+                                "column": 19,
+                                "line": 2
+                            },
+                            "name": "void",
+                            "value": null,
+                            "literal_type": null,
+                            "operator": null,
+                            "modifiers": [],
+                            "is_array": false,
+                            "return_type": null,
+                            "field_type": null,
+                            "param_type": null,
+                            "parameters": [],
+                            "arguments": [],
+                            "statements": [],
+                            "children": [],
+                            "classes": [],
+                            "imports": [],
+                            "fields": [],
+                            "methods": [],
+                            "generic_types": [],
+                            "body": null
+                        },
+                        "field_type": null,
+                        "param_type": null,
+                        "parameters": [
+                            {
+                                "node_type": "Parameter",
+                                "position": {
+                                    "column": 42,
+                                    "line": 2
+                                },
+                                "name": "args",
+                                "value": null,
+                                "literal_type": null,
+                                "operator": null,
+                                "modifiers": [],
+                                "is_array": null,
+                                "return_type": null,
+                                "field_type": null,
+                                "param_type": {
+                                    "node_type": "Type",
+                                    "position": {
+                                        "column": 29,
+                                        "line": 2
+                                    },
+                                    "name": "String",
+                                    "value": null,
+                                    "literal_type": null,
+                                    "operator": null,
+                                    "modifiers": [],
+                                    "is_array": true,
+                                    "return_type": null,
+                                    "field_type": null,
+                                    "param_type": null,
+                                    "parameters": [],
+                                    "arguments": [],
+                                    "statements": [],
+                                    "children": [],
+                                    "classes": [],
+                                    "imports": [],
+                                    "fields": [],
+                                    "methods": [],
+                                    "generic_types": [],
+                                    "body": null
+                                },
+                                "parameters": [],
+                                "arguments": [],
+                                "statements": [],
+                                "children": [],
+                                "classes": [],
+                                "imports": [],
+                                "fields": [],
+                                "methods": [],
+                                "generic_types": [],
+                                "body": null
+                            }
+                        ],
+                        "arguments": [],
+                        "statements": [],
+                        "children": [],
+                        "classes": [],
+                        "imports": [],
+                        "fields": [],
+                        "methods": [],
+                        "generic_types": [],
+                        "body": {
+                            "node_type": "Block",
+                            "position": {
+                                "column": 44,
+                                "line": 2
+                            },
+                            "name": null,
+                            "value": null,
+                            "literal_type": null,
+                            "operator": null,
+                            "modifiers": [],
+                            "is_array": null,
+                            "return_type": null,
+                            "field_type": null,
+                            "param_type": null,
+                            "parameters": [],
+                            "arguments": [],
+                            "statements": [
+                                {
+                                    "node_type": "ExpressionStatement",
+                                    "position": {
+                                        "column": 9,
+                                        "line": 3
+                                    },
+                                    "name": null,
+                                    "value": null,
+                                    "literal_type": null,
+                                    "operator": null,
+                                    "modifiers": [],
+                                    "is_array": null,
+                                    "return_type": null,
+                                    "field_type": null,
+                                    "param_type": null,
+                                    "parameters": [],
+                                    "arguments": [],
+                                    "statements": [],
+                                    "children": [
+                                        {
+                                            "node_type": "MethodCall",
+                                            "position": {
+                                                "column": 9,
+                                                "line": 3
+                                            },
+                                            "name": null,
+                                            "value": null,
+                                            "literal_type": null,
+                                            "operator": null,
+                                            "modifiers": [],
+                                            "is_array": null,
+                                            "return_type": null,
+                                            "field_type": null,
+                                            "param_type": null,
+                                            "parameters": [],
+                                            "arguments": [
+                                                {
+                                                    "node_type": "Literal",
+                                                    "position": {
+                                                        "column": 28,
+                                                        "line": 3
+                                                    },
+                                                    "name": null,
+                                                    "value": "Try programiz.pro",
+                                                    "literal_type": "string",
+                                                    "operator": null,
+                                                    "modifiers": [],
+                                                    "is_array": null,
+                                                    "return_type": null,
+                                                    "field_type": null,
+                                                    "param_type": null,
+                                                    "parameters": [],
+                                                    "arguments": [],
+                                                    "statements": [],
+                                                    "children": [],
+                                                    "classes": [],
+                                                    "imports": [],
+                                                    "fields": [],
+                                                    "methods": [],
+                                                    "generic_types": [],
+                                                    "body": null
+                                                }
+                                            ],
+                                            "statements": [],
+                                            "children": [
+                                                {
+                                                    "node_type": "FieldAccess",
+                                                    "position": {
+                                                        "column": 9,
+                                                        "line": 3
+                                                    },
+                                                    "name": null,
+                                                    "value": null,
+                                                    "literal_type": null,
+                                                    "operator": null,
+                                                    "modifiers": [],
+                                                    "is_array": null,
+                                                    "return_type": null,
+                                                    "field_type": null,
+                                                    "param_type": null,
+                                                    "parameters": [],
+                                                    "arguments": [],
+                                                    "statements": [],
+                                                    "children": [
+                                                        {
+                                                            "node_type": "FieldAccess",
+                                                            "position": {
+                                                                "column": 9,
+                                                                "line": 3
+                                                            },
+                                                            "name": null,
+                                                            "value": null,
+                                                            "literal_type": null,
+                                                            "operator": null,
+                                                            "modifiers": [],
+                                                            "is_array": null,
+                                                            "return_type": null,
+                                                            "field_type": null,
+                                                            "param_type": null,
+                                                            "parameters": [],
+                                                            "arguments": [],
+                                                            "statements": [],
+                                                            "children": [
+                                                                {
+                                                                    "node_type": "Identifier",
+                                                                    "position": {
+                                                                        "column": 9,
+                                                                        "line": 3
+                                                                    },
+                                                                    "name": "System",
+                                                                    "value": null,
+                                                                    "literal_type": null,
+                                                                    "operator": null,
+                                                                    "modifiers": [],
+                                                                    "is_array": null,
+                                                                    "return_type": null,
+                                                                    "field_type": null,
+                                                                    "param_type": null,
+                                                                    "parameters": [],
+                                                                    "arguments": [],
+                                                                    "statements": [],
+                                                                    "children": [],
+                                                                    "classes": [],
+                                                                    "imports": [],
+                                                                    "fields": [],
+                                                                    "methods": [],
+                                                                    "generic_types": [],
+                                                                    "body": null
+                                                                },
+                                                                {
+                                                                    "node_type": "Identifier",
+                                                                    "position": {
+                                                                        "column": 19,
+                                                                        "line": 3
+                                                                    },
+                                                                    "name": "out",
+                                                                    "value": null,
+                                                                    "literal_type": null,
+                                                                    "operator": null,
+                                                                    "modifiers": [],
+                                                                    "is_array": null,
+                                                                    "return_type": null,
+                                                                    "field_type": null,
+                                                                    "param_type": null,
+                                                                    "parameters": [],
+                                                                    "arguments": [],
+                                                                    "statements": [],
+                                                                    "children": [],
+                                                                    "classes": [],
+                                                                    "imports": [],
+                                                                    "fields": [],
+                                                                    "methods": [],
+                                                                    "generic_types": [],
+                                                                    "body": null
+                                                                }
+                                                            ],
+                                                            "classes": [],
+                                                            "imports": [],
+                                                            "fields": [],
+                                                            "methods": [],
+                                                            "generic_types": [],
+                                                            "body": null
+                                                        },
+                                                        {
+                                                            "node_type": "Identifier",
+                                                            "position": {
+                                                                "column": 27,
+                                                                "line": 3
+                                                            },
+                                                            "name": "println",
+                                                            "value": null,
+                                                            "literal_type": null,
+                                                            "operator": null,
+                                                            "modifiers": [],
+                                                            "is_array": null,
+                                                            "return_type": null,
+                                                            "field_type": null,
+                                                            "param_type": null,
+                                                            "parameters": [],
+                                                            "arguments": [],
+                                                            "statements": [],
+                                                            "children": [],
+                                                            "classes": [],
+                                                            "imports": [],
+                                                            "fields": [],
+                                                            "methods": [],
+                                                            "generic_types": [],
+                                                            "body": null
+                                                        }
+                                                    ],
+                                                    "classes": [],
+                                                    "imports": [],
+                                                    "fields": [],
+                                                    "methods": [],
+                                                    "generic_types": [],
+                                                    "body": null
+                                                }
+                                            ],
+                                            "classes": [],
+                                            "imports": [],
+                                            "fields": [],
+                                            "methods": [],
+                                            "generic_types": [],
+                                            "body": null
+                                        }
+                                    ],
+                                    "classes": [],
+                                    "imports": [],
+                                    "fields": [],
+                                    "methods": [],
+                                    "generic_types": [],
+                                    "body": null
+                                }
+                            ],
+                            "children": [],
+                            "classes": [],
+                            "imports": [],
+                            "fields": [],
+                            "methods": [],
+                            "generic_types": [],
+                            "body": null
+                        }
+                    }
+                ],
+                "generic_types": [],
+                "body": null
+            }
+        ],
+        "imports": [],
+        "fields": [],
+        "methods": [],
+        "generic_types": [],
+        "body": null
+    },
+    "success": true
+}
